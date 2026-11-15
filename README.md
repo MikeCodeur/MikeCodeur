@@ -85,11 +85,11 @@ Actually:
 
 ### 🔥 Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/MikeCodeur/zero-to-prod/pull/2) in [MikeCodeur/zero-to-prod](https://github.com/MikeCodeur/zero-to-prod)
-2. 💪 Opened PR [#2](https://github.com/MikeCodeur/zero-to-prod/pull/2) in [MikeCodeur/zero-to-prod](https://github.com/MikeCodeur/zero-to-prod)
-3. 🎉 Merged PR [#1](https://github.com/MikeCodeur/zero-to-prod/pull/1) in [MikeCodeur/zero-to-prod](https://github.com/MikeCodeur/zero-to-prod)
-4. ❗ Opened issue [#3233](https://github.com/better-auth/better-auth/issues/3233) in [better-auth/better-auth](https://github.com/better-auth/better-auth)
-5. 🗣 Commented on [#1](https://github.com/MikeCodeur/typescript-expert/issues/1#issuecomment-2219188953) in [MikeCodeur/typescript-expert](https://github.com/MikeCodeur/typescript-expert)
+1. 🎉 Merged PR [#8](https://github.com/MikeCodeur/zero-to-prod/pull/8) in [MikeCodeur/zero-to-prod](https://github.com/MikeCodeur/zero-to-prod)
+2. 💪 Opened PR [#8](https://github.com/MikeCodeur/zero-to-prod/pull/8) in [MikeCodeur/zero-to-prod](https://github.com/MikeCodeur/zero-to-prod)
+3. 🎉 Merged PR [#7](https://github.com/MikeCodeur/zero-to-prod/pull/7) in [MikeCodeur/zero-to-prod](https://github.com/MikeCodeur/zero-to-prod)
+4. 💪 Opened PR [#7](https://github.com/MikeCodeur/zero-to-prod/pull/7) in [MikeCodeur/zero-to-prod](https://github.com/MikeCodeur/zero-to-prod)
+5. 🎉 Merged PR [#6](https://github.com/MikeCodeur/zero-to-prod/pull/6) in [MikeCodeur/zero-to-prod](https://github.com/MikeCodeur/zero-to-prod)
 <!--END_SECTION:activity-->
 
 ### ⭐ GitHub Stats
