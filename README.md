@@ -99,11 +99,11 @@ Actually:
 ### 📺 Last Youtube:
 
 <!-- YOUTUBE:START -->
+- [Ma Dark Factory a remplacé 12 SaaS en un mois](https://www.youtube.com/watch?v=0THYfonB43w)
 - [Personne ne gagne d&#39;argent avec l&#39;IA ?](https://www.youtube.com/watch?v=EgzZcbesVY0)
 - [Développeurs : 10 règles pour garder l’avantage avec l’IA](https://www.youtube.com/watch?v=y5ST_XRxHFA)
 - [J’ai recodé mon propre After Effects avec Opus 5.5](https://www.youtube.com/watch?v=L6ZPKrL09_o)
 - [Opus 5.5 + HyperFrames + ElevenLabs : les motion designers devraient s&#39;inquiéter](https://www.youtube.com/watch?v=cXL_it6Zdyg)
-- [OpenAI DevDay 2026 : les 15 annonces qui comptent pour les développeurs](https://www.youtube.com/watch?v=TVbOHIfaefE)
 <!-- YOUTUBE:END -->
 
 <details>
