@@ -99,7 +99,7 @@ Actually:
 ### 📺 Last Youtube:
 
 <!-- YOUTUBE:START -->
-- [Les postes dev qui explosent en 2027 &lpar;et combien ils paient&rpar;](https://www.youtube.com/watch?v=efE9XVsMx6I)
+- [J&#39;ai analysé les offres dev 2027](https://www.youtube.com/watch?v=efE9XVsMx6I)
 - [🔴 Développeurs, il nous reste deux ans ? · Le métier de dev en 2027 &lpar;live&rpar;](https://www.youtube.com/watch?v=TufjUWp0Wj4)
 - [Ma Dark Factory a remplacé 12 SaaS en un mois](https://www.youtube.com/watch?v=0THYfonB43w)
 - [Personne ne gagne d&#39;argent avec l&#39;IA ?](https://www.youtube.com/watch?v=EgzZcbesVY0)
