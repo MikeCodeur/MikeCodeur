@@ -99,11 +99,11 @@ Actually:
 ### 📺 Last Youtube:
 
 <!-- YOUTUBE:START -->
+- [Claude Duet est disponible &lpar;mais pas en france&rpar;](https://www.youtube.com/watch?v=y_HPEsRTCCM)
 - [GPT-6.3 Astra transforme n&#39;importe quelle vidéo en 3D](https://www.youtube.com/watch?v=10uvHSLQ1cU)
 - [Ce repo n°1 de GitHub va enfin gérer ton architecture](https://www.youtube.com/watch?v=bf5SpcKeocw)
 - [J&#39;ai analysé les offres dev 2027](https://www.youtube.com/watch?v=efE9XVsMx6I)
 - [🔴 Développeurs, il nous reste deux ans ? · Le métier de dev en 2027 &lpar;live&rpar;](https://www.youtube.com/watch?v=TufjUWp0Wj4)
-- [Ma Dark Factory a remplacé 12 SaaS en un mois](https://www.youtube.com/watch?v=0THYfonB43w)
 <!-- YOUTUBE:END -->
 
 <details>
