@@ -99,11 +99,11 @@ Actually:
 ### 📺 Last Youtube:
 
 <!-- YOUTUBE:START -->
+- [Même score, 10 fois moins cher : Opus 5.5 vs Fable 5.2](https://www.youtube.com/shorts/8nFdkl2Aw5Y)
 - [Claude Code seul ne suffit plus](https://www.youtube.com/shorts/iqooXn6BmlE)
 - [Le développeur anti-IA est en voie de disparition](https://www.youtube.com/shorts/3pCvnvHLf4U)
 - [GPT 6.3 Astra a codé un jeu vidéo dans Unreal en 12 heures](https://www.youtube.com/watch?v=r5aWizZ4MXI)
 - [Les offres de dev s&#39;effondrent](https://www.youtube.com/shorts/nXdfCaO8RHg)
-- [Claude Duet est disponible &lpar;mais pas en france&rpar;](https://www.youtube.com/watch?v=y_HPEsRTCCM)
 <!-- YOUTUBE:END -->
 
 <details>
