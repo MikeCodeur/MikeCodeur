@@ -99,11 +99,11 @@ Actually:
 ### 📺 Last Youtube:
 
 <!-- YOUTUBE:START -->
+- [Un jeu entièrement fait par l&#39;IA : GPT 6.3 Astra a tout généré](https://www.youtube.com/shorts/BDStCZaqL8E)
 - [Les 3 métiers qui recrutent en 2026-2027](https://www.youtube.com/shorts/1pOTSFlxO60)
 - [Même score, 10 fois moins cher : Opus 5.5 vs Fable 5.2](https://www.youtube.com/shorts/8nFdkl2Aw5Y)
 - [Claude Code seul ne suffit plus](https://www.youtube.com/shorts/iqooXn6BmlE)
 - [Le développeur anti-IA est en voie de disparition](https://www.youtube.com/shorts/3pCvnvHLf4U)
-- [GPT 6.3 Astra a codé un jeu vidéo dans Unreal en 12 heures](https://www.youtube.com/watch?v=r5aWizZ4MXI)
 <!-- YOUTUBE:END -->
 
 <details>
