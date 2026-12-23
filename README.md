@@ -99,11 +99,11 @@ Actually:
 ### 📺 Last Youtube:
 
 <!-- YOUTUBE:START -->
+- [Le métier tech qui a explosé de +729 % en un an](https://www.youtube.com/shorts/1e7GzBqXUig)
 - [Cette IA analyse une vidéo et la rejoue en 3D](https://www.youtube.com/shorts/35XmoXx4djY)
 - [Opus 5.6 : Claude rattrape GPT-6.3 Astra ?](https://www.youtube.com/watch?v=ReT0b6St27c)
 - [Un jeu entièrement fait par l&#39;IA : GPT 6.3 Astra a tout généré](https://www.youtube.com/shorts/BDStCZaqL8E)
 - [Les 3 métiers qui recrutent en 2026-2027](https://www.youtube.com/shorts/1pOTSFlxO60)
-- [Même score, 10 fois moins cher : Opus 5.5 vs Fable 5.2](https://www.youtube.com/shorts/8nFdkl2Aw5Y)
 <!-- YOUTUBE:END -->
 
 <details>
