@@ -99,11 +99,11 @@ Actually:
 ### 📺 Last Youtube:
 
 <!-- YOUTUBE:START -->
+- [Comment reproduire le jeu « fait par l&#39;IA » : les 4 outils utilisés](https://www.youtube.com/shorts/y2ewUNOl-Hs)
 - [GPT 6.3 Astra en 3D : je n&#39;en reviens pas](https://www.youtube.com/shorts/vN0CdgsBtrU)
 - [Le métier tech qui a explosé de +729 % en un an](https://www.youtube.com/shorts/1e7GzBqXUig)
 - [Cette IA analyse une vidéo et la rejoue en 3D](https://www.youtube.com/shorts/35XmoXx4djY)
 - [Opus 5.6 : Claude rattrape GPT-6.3 Astra ?](https://www.youtube.com/watch?v=ReT0b6St27c)
-- [Un jeu entièrement fait par l&#39;IA : GPT 6.3 Astra a tout généré](https://www.youtube.com/shorts/BDStCZaqL8E)
 <!-- YOUTUBE:END -->
 
 <details>
