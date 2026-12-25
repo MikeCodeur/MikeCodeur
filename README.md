@@ -99,11 +99,11 @@ Actually:
 ### 📺 Last Youtube:
 
 <!-- YOUTUBE:START -->
+- [Dev, tu es la dinde de Noël](https://www.youtube.com/shorts/vfM1rGE5TEU)
 - [Ton agent IA n&#39;a pas besoin de Chrome](https://www.youtube.com/shorts/5ZQmEabtRdA)
 - [Mon agent a pris des décisions à ma place](https://www.youtube.com/shorts/zh4sk2_UZXY)
 - [Comment reproduire le jeu « fait par l&#39;IA » : les 4 outils utilisés](https://www.youtube.com/shorts/y2ewUNOl-Hs)
 - [GPT 6.3 Astra en 3D : je n&#39;en reviens pas](https://www.youtube.com/shorts/vN0CdgsBtrU)
-- [Le métier tech qui a explosé de +729 % en un an](https://www.youtube.com/shorts/1e7GzBqXUig)
 <!-- YOUTUBE:END -->
 
 <details>
