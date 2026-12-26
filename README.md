@@ -99,11 +99,11 @@ Actually:
 ### 📺 Last Youtube:
 
 <!-- YOUTUBE:START -->
+- [GTA 7 fait par l&#39;IA ? Ce qu&#39;il faut vraiment pour y arriver](https://www.youtube.com/shorts/MQvfnGKehk4)
 - [Cet outil te montre les problèmes, il ne les règle pas](https://www.youtube.com/shorts/Ik-K2AYcl8g)
 - [Dev, tu es la dinde de Noël](https://www.youtube.com/shorts/vfM1rGE5TEU)
 - [Ton agent IA n&#39;a pas besoin de Chrome](https://www.youtube.com/shorts/5ZQmEabtRdA)
 - [Mon agent a pris des décisions à ma place](https://www.youtube.com/shorts/zh4sk2_UZXY)
-- [Comment reproduire le jeu « fait par l&#39;IA » : les 4 outils utilisés](https://www.youtube.com/shorts/y2ewUNOl-Hs)
 <!-- YOUTUBE:END -->
 
 <details>
