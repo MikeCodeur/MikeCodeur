@@ -99,11 +99,11 @@ Actually:
 ### 📺 Last Youtube:
 
 <!-- YOUTUBE:START -->
+- [Les « cockpits d&#39;agents » qui clignotent, c&#39;est du bullshit](https://www.youtube.com/shorts/nQLStoNPSZ8)
 - [Ton code est peut-être un plat de spaghetti](https://www.youtube.com/shorts/inaFotI_9ls)
 - [GTA 7 fait par l&#39;IA ? Ce qu&#39;il faut vraiment pour y arriver](https://www.youtube.com/shorts/MQvfnGKehk4)
 - [Cet outil te montre les problèmes, il ne les règle pas](https://www.youtube.com/shorts/Ik-K2AYcl8g)
 - [Dev, tu es la dinde de Noël](https://www.youtube.com/shorts/vfM1rGE5TEU)
-- [Ton agent IA n&#39;a pas besoin de Chrome](https://www.youtube.com/shorts/5ZQmEabtRdA)
 <!-- YOUTUBE:END -->
 
 <details>
