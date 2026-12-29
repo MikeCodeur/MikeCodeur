@@ -99,11 +99,11 @@ Actually:
 ### 📺 Last Youtube:
 
 <!-- YOUTUBE:START -->
+- [Mon éditeur de code ne sert plus à rien &lpar;ou presque&rpar;](https://www.youtube.com/shorts/rinpXBfrvbU)
 - [Plus aucun dev n&#39;écrit de code. Et toi, tu fais quoi ?](https://www.youtube.com/shorts/UGNx7sRcapU)
 - [Tu merges ta pull request sans la relire ?](https://www.youtube.com/shorts/jGIOqLqfP24)
 - [Les « cockpits d&#39;agents » qui clignotent, c&#39;est du bullshit](https://www.youtube.com/shorts/nQLStoNPSZ8)
 - [Ton code est peut-être un plat de spaghetti](https://www.youtube.com/shorts/inaFotI_9ls)
-- [GTA 7 fait par l&#39;IA ? Ce qu&#39;il faut vraiment pour y arriver](https://www.youtube.com/shorts/MQvfnGKehk4)
 <!-- YOUTUBE:END -->
 
 <details>
