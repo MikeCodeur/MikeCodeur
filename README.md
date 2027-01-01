@@ -99,11 +99,11 @@ Actually:
 ### 📺 Last Youtube:
 
 <!-- YOUTUBE:START -->
+- [Ce que l&#39;IA va faire en 2027 dépasse tout ce qu&#39;on imagine](https://www.youtube.com/watch?v=_chh_LA9lo4)
 - [Mon éditeur de code ne sert plus à rien &lpar;ou presque&rpar;](https://www.youtube.com/shorts/rinpXBfrvbU)
 - [Plus aucun dev n&#39;écrit de code. Et toi, tu fais quoi ?](https://www.youtube.com/shorts/UGNx7sRcapU)
 - [Tu merges ta pull request sans la relire ?](https://www.youtube.com/shorts/jGIOqLqfP24)
 - [Les « cockpits d&#39;agents » qui clignotent, c&#39;est du bullshit](https://www.youtube.com/shorts/nQLStoNPSZ8)
-- [Ton code est peut-être un plat de spaghetti](https://www.youtube.com/shorts/inaFotI_9ls)
 <!-- YOUTUBE:END -->
 
 <details>
